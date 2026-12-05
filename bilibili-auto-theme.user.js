@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         哔哩哔哩 自动深浅色
-// @namespace    https://lornyx.top/bilibili-auto-theme
+// @namespace    Bilibili@旧笆痕Lornyx
 // @version      1.2.2
 // @description  让哔哩哔哩网页版主题自动跟随系统深浅色，或按自定义时间段自动切换，无需手动点开关。
 // @author       lornyx
